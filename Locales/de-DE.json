@@ -1,0 +1,91 @@
+{
+  "adjectives": [
+    "Glücklich", "Traurig", "Blau", "Rot", "Golden", "Silber", "Schwarz", "Weiß", "Hell", "Dunkel",
+    "Verrückt", "Wild", "Sanft", "Laut", "Leise", "Elektrisch", "Kosmisch", "Mystisch", "Episch", "Winzig",
+    "Gebrochen", "Perfekt", "Leer", "Voll", "Verloren", "Gefunden", "Frei", "Gefangen", "Süß", "Bitter",
+    "Aufsteigend", "Fallend", "Drehend", "Tanzend", "Gefroren", "Brennend", "Still", "Ohrenbetäubend", "Sanft", "Rau"
+  ],
+  "nouns": [
+    "Träume", "Nächte", "Tage", "Sterne", "Herzen", "Seelen", "Köpfe", "Hände", "Augen", "Tränen",
+    "Donner", "Blitz", "Regen", "Schnee", "Wind", "Feuer", "Wasser", "Erde", "Himmel", "Sonne",
+    "Straßen", "Gassen", "Türen", "Mauern", "Berge", "Täler", "Flüsse", "Ozeane", "Inseln", "Wälder",
+    "Rosen", "Dornen", "Blütenblätter", "Blätter", "Samen", "Blumen", "Bäume", "Gärten", "Felder", "Flügel"
+  ],
+  "verbs": [
+    "Tanzen", "Singen", "Fliegen", "Laufen", "Gehen", "Fallen", "Aufsteigen", "Drehen", "Brennen", "Erstarren",
+    "Brechen", "Bauen", "Erschaffen", "Zerstören", "Heilen", "Verletzen", "Lieben", "Hassen", "Suchen", "Finden",
+    "Jagen", "Fangen", "Verlieren", "Gewinnen", "Geben", "Nehmen", "Verlassen", "Ankommen", "Bleiben", "Gehen"
+  ],
+  "places": [
+    "Tokio", "Paris", "New York", "London", "Berlin", "Barcelona", "Amsterdam", "Rom", "Venedig", "Prag",
+    "Bangkok", "Dubai", "Singapur", "Sydney", "Melbourne", "Kairo", "Marrakesch", "Bali", "Seoul", "Istanbul"
+  ],
+  "bandSuffixes": [
+    "Band", "Jungen", "Mädchen", "Orchester", "Ensemble", "Projekt", "Kollektiv", "Sound", "Erlebnis", "Bewegung",
+    "Kraft", "Vereinigung", "Allianz", "Gesellschaft", "Republik", "Königreich", "Reich", "Dynastie", "Kreis", "Versammlung"
+  ],
+  "firstNames": [
+    "James", "John", "Robert", "Michael", "William", "David", "Richard", "Charles", "Joseph", "Thomas",
+    "Maria", "Patricia", "Jennifer", "Linda", "Barbara", "Elisabeth", "Susan", "Jessica", "Sarah", "Karen",
+    "Marcus", "Anthony", "Christopher", "Daniel", "Matthew", "Andrew", "Kenneth", "Kevin", "Brian", "Edward",
+    "Alex", "Casey", "Jordan", "Morgan", "Riley", "Avery", "Quinn", "Skylar", "Taylor", "Reese"
+  ],
+  "lastNames": [
+    "Schmidt", "Müller", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann",
+    "Schäfer", "Koch", "Bauer", "Krüger", "Krämer", "Huber", "Kaiser", "Kraus", "König", "Krause",
+    "Stein", "Berg", "Wald", "Brun", "Brunner", "Hartmann", "Zimmermann", "Richter", "Klein", "Groß"
+  ],
+  "genres": [
+    "Pop", "Rock", "Hip-Hop", "Jazz", "Blues", "Country", "R&B", "Elektronik", "House", "Techno",
+    "Klassik", "Metal", "Heavy Metal", "Volks", "Reggae", "Soul", "Funk", "Disco", "Punk", "Indie",
+    "Alternative", "Ambient", "Experimentell", "Synthpop", "Lo-Fi", "Trap", "Dubstep", "Drum and Bass", "Garage", "Grunge"
+  ],
+  "albumWords": [
+    "Echos", "Reflexionen", "Visionen", "Erinnerungen", "Geschichten", "Märchen", "Reisen", "Abenteuer", "Entdeckungen", "Offenbarungen",
+    "Symphonie", "Harmonie", "Melodie", "Reim", "Rhythmus", "Puls", "Beat", "Fluss", "Energie", "Kraft",
+    "Flüstern", "Schreie", "Stille", "Donner", "Stürme", "Sonnenlicht", "Mondlicht", "Sternenlicht", "Träume", "Wirklichkeit",
+    "Fragmente", "Stücke", "Momente", "Sekunden", "Stunden", "Tage", "Jahre", "Jahrhunderte", "Äonen", "Ewigkeit"
+  ],
+  "lyricPhrases": [
+    "Jeder Beat erinnert mich an dich, reißt mich auseinander",
+    "In den Millionen Sonnen, die scheinen, bist du der hellste Stern",
+    "Bei Tagesanbruch bist du alles, was ich will, egal wie weit",
+    "Oh Melanie, ich versuche, weiterzumachen",
+    "Tanzen in den Schatten deiner Liebe",
+    "Zuflucht in der ruhigen Nacht finden",
+    "Hell brennend durch die endlose Finsternis",
+    "Wenn sich die Welt zu klein anfühlt",
+    "Deine Stimme hallt durch meine Seele",
+    "Wir sollten für immer zusammen sein",
+    "Verloren im Rhythmus deines Herzschlags",
+    "Erreichen nach etwas, das ich nicht halten kann",
+    "Die Stille spricht tausend Worte",
+    "In deinen Augen finde ich mein Zuhause",
+    "Jeder Moment mit dir fühlt sich wie ein Traum an",
+    "Jagd auf Schatten, die verblassen",
+    "Du bist die Melodie in meinem Sinn",
+    "Für immer ist nicht lange genug",
+    "Wenn du weg bist, verblassen die Farben",
+    "Ich sehe dich in jedem Stern oben",
+    "Diese Liebe verbrennt mich lebendig",
+    "In der Finsternis bist du mein Führer",
+    "Unsere Geschichte am Himmel geschrieben",
+    "Zeit steht still, wenn du in meiner Nähe bist",
+    "Du bist mein Anker im Sturm",
+    "Jeden Herzschlag ruft deinen Namen",
+    "In dieser Welt aus Grau, du bist meine Farbe",
+    "Wir tanzen am Rande der Ewigkeit",
+    "Deine Berührung entzündet etwas Tiefes",
+    "Ich würde dir überall folgen",
+    "Die Welt verblasst, wenn ich bei dir bin",
+    "Du bist der Grund, warum ich wieder glaube",
+    "Im Chaos bringst du mir Frieden",
+    "Mein Herz schlägt nur für dich",
+    "Jede Note singt deinen Namen",
+    "Du bist das Licht in meiner Finsternis",
+    "Für immer beginnt mit dir",
+    "In deinen Armen finde ich meine Flügel",
+    "Die Musik spielt nur für dich",
+    "Du bist der Traum, aus dem ich nie aufwachen will"
+  ]
+}

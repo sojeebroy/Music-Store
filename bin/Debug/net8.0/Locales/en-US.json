@@ -1,0 +1,91 @@
+{
+  "adjectives": [
+    "Happy", "Sad", "Blue", "Red", "Golden", "Silver", "Black", "White", "Bright", "Dark",
+    "Crazy", "Wild", "Gentle", "Loud", "Quiet", "Electric", "Cosmic", "Mystic", "Epic", "Tiny",
+    "Broken", "Perfect", "Empty", "Full", "Lost", "Found", "Free", "Trapped", "Sweet", "Bitter",
+    "Rising", "Falling", "Spinning", "Dancing", "Frozen", "Burning", "Silent", "Deafening", "Smooth", "Rough"
+  ],
+  "nouns": [
+    "Dreams", "Nights", "Days", "Stars", "Hearts", "Souls", "Minds", "Hands", "Eyes", "Tears",
+    "Thunder", "Lightning", "Rain", "Snow", "Wind", "Fire", "Water", "Earth", "Sky", "Sun",
+    "Roads", "Streets", "Doors", "Walls", "Mountains", "Valleys", "Rivers", "Oceans", "Islands", "Forests",
+    "Roses", "Thorns", "Petals", "Leaves", "Seeds", "Flowers", "Trees", "Gardens", "Fields", "Wings"
+  ],
+  "verbs": [
+    "Dancing", "Singing", "Flying", "Running", "Walking", "Falling", "Rising", "Spinning", "Burning", "Freezing",
+    "Breaking", "Building", "Creating", "Destroying", "Healing", "Hurting", "Loving", "Hating", "Seeking", "Finding",
+    "Chasing", "Catching", "Losing", "Winning", "Giving", "Taking", "Leaving", "Arriving", "Staying", "Going"
+  ],
+  "places": [
+    "Tokyo", "Paris", "New York", "London", "Berlin", "Barcelona", "Amsterdam", "Rome", "Venice", "Prague",
+    "Bangkok", "Dubai", "Singapore", "Sydney", "Melbourne", "Cairo", "Marrakech", "Bali", "Bangkok", "Seoul"
+  ],
+  "bandSuffixes": [
+    "Band", "Boys", "Girls", "Orchestra", "Ensemble", "Project", "Collective", "Sound", "Experience", "Movement",
+    "Force", "Union", "Alliance", "Society", "Republic", "Kingdom", "Empire", "Dynasty", "Circle", "Assembly"
+  ],
+  "firstNames": [
+    "James", "John", "Robert", "Michael", "William", "David", "Richard", "Charles", "Joseph", "Thomas",
+    "Mary", "Patricia", "Jennifer", "Linda", "Barbara", "Elizabeth", "Susan", "Jessica", "Sarah", "Karen",
+    "Marcus", "Anthony", "Christopher", "Daniel", "Matthew", "Andrew", "Kenneth", "Kevin", "Brian", "Edward",
+    "Alex", "Casey", "Jordan", "Morgan", "Riley", "Avery", "Quinn", "Skylar", "Taylor", "Reese"
+  ],
+  "lastNames": [
+    "Smith", "Johnson", "Williams", "Brown", "Jones", "Garcia", "Miller", "Davis", "Rodriguez", "Martinez",
+    "Hernandez", "Lopez", "Gonzalez", "Wilson", "Anderson", "Thomas", "Taylor", "Moore", "Jackson", "Martin",
+    "Stone", "Norton", "Parker", "Summers", "Knight", "Sullivan", "Underwood", "Benson", "Armstrong", "Turner"
+  ],
+  "genres": [
+    "Pop", "Rock", "Hip-Hop", "Jazz", "Blues", "Country", "R&B", "Electronic", "House", "Techno",
+    "Classical", "Metal", "Heavy Metal", "Folk", "Reggae", "Soul", "Funk", "Disco", "Punk", "Indie",
+    "Alternative", "Ambient", "Experimental", "Synth-Pop", "Lo-Fi", "Trap", "Dubstep", "Drum and Bass", "Garage", "Grunge"
+  ],
+  "albumWords": [
+    "Echoes", "Reflections", "Visions", "Memories", "Stories", "Tales", "Journeys", "Adventures", "Discoveries", "Revelations",
+    "Symphony", "Harmony", "Melody", "Rhyme", "Rhythm", "Pulse", "Beat", "Flow", "Energy", "Force",
+    "Whispers", "Screams", "Silence", "Thunder", "Storms", "Sunlight", "Moonlight", "Starlight", "Dreams", "Reality",
+    "Fragments", "Pieces", "Moments", "Seconds", "Hours", "Days", "Years", "Centuries", "Eons", "Eternity"
+  ],
+  "lyricPhrases": [
+    "Every beat reminds me of you, tearing me apart",
+    "In the million suns that shine, you're the brightest star",
+    "At the break of dawn, you're all I want, no matter how far",
+    "Oh Melanie, I try to move on",
+    "Dancing in the shadows of your love",
+    "Finding solace in the quiet night",
+    "Burning brightly through the endless dark",
+    "When the world feels too small",
+    "Your voice echoes through my soul",
+    "We were meant to be forever",
+    "Lost in the rhythm of your heartbeat",
+    "Reaching for something I can't quite hold",
+    "The silence speaks a thousand words",
+    "In your eyes I find my home",
+    "Every moment with you feels like a dream",
+    "Chasing shadows that fade away",
+    "You're the melody in my mind",
+    "Forever isn't long enough",
+    "When you're gone, the colors fade",
+    "I see you in every star above",
+    "This love is burning me alive",
+    "In the darkness, you're my guide",
+    "Our story written in the sky",
+    "Time stands still when you're near",
+    "You're my anchor in the storm",
+    "Every heartbeat calls your name",
+    "In this world of gray, you're my color",
+    "We're dancing on the edge of forever",
+    "Your touch ignites something deep",
+    "I would follow you anywhere",
+    "The world fades when I'm with you",
+    "You're the reason I believe again",
+    "In the chaos, you bring me peace",
+    "My heart beats only for you",
+    "Every note sings your name",
+    "You're the light in my darkness",
+    "Forever starts with you",
+    "In your arms I find my wings",
+    "The music plays for you alone",
+    "You're the dream I never want to end"
+  ]
+}
