@@ -212,27 +212,35 @@ class MusicApp {
     paginationDiv.appendChild(nextBtn);
   }
 
-  toggleRowExpansion(row, song) {
-    const expanded = row.classList.contains('expanded');
+    toggleRowExpansion(row, song) {
+        // 1. Check if the current row is already expanded before we do anything
+        const isAlreadyExpanded = row.classList.contains('expanded');
 
-    // Close other expanded rows
-    document.querySelectorAll('.expandable-row.expanded').forEach((r) => {
-      if (r !== row) {
-        r.classList.remove('expanded');
-        const detail = r.querySelector('.row-detail');
-        if (detail) detail.remove();
-      }
-    });
+        // 2. Close ANY currently expanded rows in the table
+        document.querySelectorAll('.expandable-row.expanded').forEach((r) => {
+            r.classList.remove('expanded');
+            // Update the button icon back to down arrow
+            const btn = r.querySelector('.expand-btn');
+            if (btn) btn.textContent = '▼';
 
-    if (expanded) {
-      row.classList.remove('expanded');
-      const detail = row.querySelector('.row-detail');
-      if (detail) detail.remove();
-    } else {
-      row.classList.add('expanded');
-      const detailRow = document.createElement('tr');
-      detailRow.className = 'row-detail';
-      detailRow.innerHTML = `
+            // Remove the detail row (which is always the immediate next sibling)
+            const detail = r.nextElementSibling;
+            if (detail && detail.classList.contains('row-detail')) {
+                detail.remove();
+            }
+        });
+
+        // 3. If the row wasn't expanded, we now expand it.
+        // If it WAS expanded, we stop here (effectively toggling it off).
+        if (!isAlreadyExpanded) {
+            row.classList.add('expanded');
+            // Update button icon to indicate collapse is possible
+            const btn = row.querySelector('.expand-btn');
+            if (btn) btn.textContent = '▲';
+
+            const detailRow = document.createElement('tr');
+            detailRow.className = 'row-detail';
+            detailRow.innerHTML = `
         <td colspan="6">
           <div class="detail-content">
             <div class="cover-and-controls">
@@ -267,60 +275,57 @@ class MusicApp {
               <div id="lyrics-${song.index}" class="lyrics-container"></div>
             </div>
           </div>
-        </td>
-      </tr>`;
-      row.parentNode.insertBefore(detailRow, row.nextSibling);
+        </td>`;
 
-      // Generate cover
-      const canvas = detailRow.querySelector(`#cover-${song.index}`);
-      generateCover(canvas, BigInt(this.currentSeed) * 6364136223846793005n + BigInt(song.index), song.songTitle, song.artist);
+            row.parentNode.insertBefore(detailRow, row.nextSibling);
 
-      // Setup audio controls
-      const playBtn = detailRow.querySelector(`#play-${song.index}`);
-      const stopBtn = detailRow.querySelector(`#stop-${song.index}`);
-      const progressBar = detailRow.querySelector(`#progressBar-${song.index}`);
-      const progressFill = detailRow.querySelector(`#progressFill-${song.index}`);
-      const currentTimeDisplay = detailRow.querySelector(`#currentTime-${song.index}`);
+            // --- Keep all your original logic for covers, audio, and lyrics below ---
+            const canvas = detailRow.querySelector(`#cover-${song.index}`);
+            generateCover(canvas, BigInt(this.currentSeed) * 6364136223846793005n + BigInt(song.index), song.songTitle, song.artist);
 
-      playBtn.addEventListener('click', () => {
-        playSong(BigInt(this.currentSeed) * 6364136223846793005n + BigInt(song.index), {
-          onProgress: (currentTime, totalTime) => {
-            const percent = (currentTime / totalTime) * 100;
-            progressFill.style.width = percent + '%';
-            currentTimeDisplay.textContent = this.formatTime(currentTime);
-          }
-        });
-        playBtn.style.display = 'none';
-        stopBtn.style.display = 'inline-block';
-        startLyrics(detailRow.querySelector(`#lyrics-${song.index}`), song.lyricLines, 100);
-      });
+            const playBtn = detailRow.querySelector(`#play-${song.index}`);
+            const stopBtn = detailRow.querySelector(`#stop-${song.index}`);
+            const progressBar = detailRow.querySelector(`#progressBar-${song.index}`);
+            const progressFill = detailRow.querySelector(`#progressFill-${song.index}`);
+            const currentTimeDisplay = detailRow.querySelector(`#currentTime-${song.index}`);
 
-      stopBtn.addEventListener('click', () => {
-        stopSong();
-        stopLyrics();
-        playBtn.style.display = 'inline-block';
-        stopBtn.style.display = 'none';
-        progressFill.style.width = '0%';
-        currentTimeDisplay.textContent = '0:00';
-      });
+            playBtn.addEventListener('click', () => {
+                playSong(BigInt(this.currentSeed) * 6364136223846793005n + BigInt(song.index), {
+                    onProgress: (currentTime, totalTime) => {
+                        const percent = (currentTime / totalTime) * 100;
+                        progressFill.style.width = percent + '%';
+                        currentTimeDisplay.textContent = this.formatTime(currentTime);
+                    }
+                });
+                playBtn.style.display = 'none';
+                stopBtn.style.display = 'inline-block';
+                startLyrics(detailRow.querySelector(`#lyrics-${song.index}`), song.lyricLines, 100);
+            });
 
-      // Allow clicking on progress bar to seek (visual only, no actual seeking)
-      progressBar.addEventListener('click', (e) => {
-        const rect = progressBar.getBoundingClientRect();
-        const percent = (e.clientX - rect.left) / rect.width;
-        progressFill.style.width = (percent * 100) + '%';
-      });
+            stopBtn.addEventListener('click', () => {
+                stopSong();
+                stopLyrics();
+                playBtn.style.display = 'inline-block';
+                stopBtn.style.display = 'none';
+                progressFill.style.width = '0%';
+                currentTimeDisplay.textContent = '0:00';
+            });
 
-      // Populate lyrics
-      const lyricsDiv = detailRow.querySelector(`#lyrics-${song.index}`);
-      song.lyricLines.forEach(line => {
-        const lineDiv = document.createElement('div');
-        lineDiv.className = 'lyric-line';
-        lineDiv.textContent = line;
-        lyricsDiv.appendChild(lineDiv);
-      });
+            progressBar.addEventListener('click', (e) => {
+                const rect = progressBar.getBoundingClientRect();
+                const percent = (e.clientX - rect.left) / rect.width;
+                progressFill.style.width = (percent * 100) + '%';
+            });
+
+            const lyricsDiv = detailRow.querySelector(`#lyrics-${song.index}`);
+            song.lyricLines.forEach(line => {
+                const lineDiv = document.createElement('div');
+                lineDiv.className = 'lyric-line';
+                lineDiv.textContent = line;
+                lyricsDiv.appendChild(lineDiv);
+            });
+        }
     }
-  }
 
   formatTime(seconds) {
     const mins = Math.floor(seconds / 60);
