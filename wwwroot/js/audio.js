@@ -1,4 +1,3 @@
-// Tone.js audio engine
 let currentSynth = null;
 let currentChordSynth = null;
 let currentReverb = null;
@@ -15,7 +14,6 @@ async function playSong(seed, options = {}) {
 
   progressCallback = options.onProgress || null;
 
-  // Ensure Tone.js is loaded
   if (typeof Tone === 'undefined') {
     console.error('Tone.js not loaded');
     isPlaying = false;
@@ -24,19 +22,17 @@ async function playSong(seed, options = {}) {
 
   await Tone.start();
 
-  // Seed-based deterministic selection
   let s = Number(seed) & 0x7FFFFFFF;
   const seedRand = () => {
     s = (s * 1103515245 + 12345) & 0x7FFFFFFF;
     return s / 0x7FFFFFFF;
   };
 
-  // Pick key, scale, tempo, and chords
   const keys = ['C', 'D', 'E', 'F', 'G', 'A', 'B'];
   const key = keys[Math.floor(seedRand() * keys.length)];
   const isMajor = seedRand() < 0.5;
   const scale = isMajor ? 'major' : 'minor';
-  const tempo = 80 + Math.floor(seedRand() * 61); // 80-140 BPM
+  const tempo = 80 + Math.floor(seedRand() * 61); 
   const chordPatterns = [
     ['I', 'IV', 'V', 'vi'],
     ['I', 'V', 'vi', 'IV'],
@@ -45,11 +41,9 @@ async function playSong(seed, options = {}) {
   ];
   const chordPattern = chordPatterns[Math.floor(seedRand() * chordPatterns.length)];
 
-  // Scale notes
   const scaleNotes = getScaleNotes(key, scale);
   const chordNotes = getChordNotes(chordPattern, key, scale);
 
-  // Create synths
   currentSynth = new Tone.Synth({
     oscillator: { type: 'triangle' },
     envelope: {
@@ -70,21 +64,17 @@ async function playSong(seed, options = {}) {
     }
   }).toDestination();
 
-  // Add effects
   currentReverb = new Tone.Reverb({ decay: 2 }).connect(Tone.Destination);
   currentVolume = new Tone.Volume(-6).connect(currentReverb);
   currentSynth.connect(currentVolume);
   currentChordSynth.connect(currentVolume);
 
-  // Set tempo
   Tone.Transport.bpm.value = tempo;
 
-  // Calculate duration: 8 bars, 4 beats per bar
-  const barDuration = (60 / tempo) * 4; // in seconds
+  const barDuration = (60 / tempo) * 4; 
   const barsToPlay = 8;
   totalDuration = barDuration * barsToPlay;
 
-  // Create 8-bar loop
   const now = Tone.now();
 
   let barIndex = 0;
@@ -93,16 +83,13 @@ async function playSong(seed, options = {}) {
     for (let bar = 0; bar < barsToPlay; bar++) {
       const barTime = now + bar * barDuration;
 
-      // Play chord
       const chordNotesForBar = chordNotes[bar % chordNotes.length];
       currentChordSynth.triggerAttackRelease(chordNotesForBar, barDuration - 0.1, barTime);
 
-      // Play melody (4 notes per bar)
       for (let noteIdx = 0; noteIdx < 4; noteIdx++) {
         const noteTime = barTime + (noteIdx * barDuration / 4);
         const noteDuration = barDuration / 4 - 0.05;
 
-        // Select note from scale with some passing tones
         s = (s * 1103515245 + 12345) & 0x7FFFFFFF;
         const note = scaleNotes[Math.floor((s / 0x7FFFFFFF) * scaleNotes.length)];
 
@@ -115,7 +102,6 @@ async function playSong(seed, options = {}) {
   playbackStartTime = now;
   Tone.Transport.start(now);
 
-  // Setup progress tracking
   if (progressCallback) {
     clearInterval(progressInterval);
     progressInterval = setInterval(() => {

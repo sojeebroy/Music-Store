@@ -3,12 +3,56 @@
   "WorkspaceRootPath": "D:\\Itransition\\Music Store\\Music-Store\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\services\\songgeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:services\\songgeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\locales\\en-us.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:locales\\en-us.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\locales\\de-de.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:locales\\de-de.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:controllers\\songscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\wwwroot\\js\\lyrics.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:wwwroot\\js\\lyrics.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\wwwroot\\js\\cover.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:wwwroot\\js\\cover.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\wwwroot\\js\\audio.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:wwwroot\\js\\audio.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|d:\\itransition\\music store\\music-store\\wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CB4AC38F-9AA6-E775-549A-CAA8A644CBD7}|Music Store.csproj|solutionrelative:wwwroot\\js\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,25 +67,168 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T23:15:31.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T23:11:14.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-22T23:10:36.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SongGeneratorService.cs",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Services\\SongGeneratorService.cs",
+              "RelativeDocumentMoniker": "Services\\SongGeneratorService.cs",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Services\\SongGeneratorService.cs",
+              "RelativeToolTip": "Services\\SongGeneratorService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T23:10:00.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "en-US.json",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Locales\\en-US.json",
+              "RelativeDocumentMoniker": "Locales\\en-US.json",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Locales\\en-US.json",
+              "RelativeToolTip": "Locales\\en-US.json",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T23:08:28.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "de-DE.json",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Locales\\de-DE.json",
+              "RelativeDocumentMoniker": "Locales\\de-DE.json",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Locales\\de-DE.json",
+              "RelativeToolTip": "Locales\\de-DE.json",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T23:08:18.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SongsController.cs",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Controllers\\SongsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SongsController.cs",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Controllers\\SongsController.cs",
+              "RelativeToolTip": "Controllers\\SongsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T23:07:38.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T23:07:28.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "lyrics.js",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\lyrics.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\lyrics.js",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\lyrics.js",
+              "RelativeToolTip": "wwwroot\\js\\lyrics.js",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-22T23:06:25.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "cover.js",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\cover.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\cover.js",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\cover.js",
+              "RelativeToolTip": "wwwroot\\js\\cover.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-22T23:05:10.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "audio.js",
+              "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\audio.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\audio.js",
+              "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\audio.js",
+              "RelativeToolTip": "wwwroot\\js\\audio.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-04-22T23:03:34.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "app.js",
               "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\app.js",
               "RelativeDocumentMoniker": "wwwroot\\js\\app.js",
               "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\js\\app.js",
               "RelativeToolTip": "wwwroot\\js\\app.js",
-              "ViewState": "AgIAANAAAAAAAAAAAAAAANUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAJkBAAAAAAAAAAAQwMgBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
               "WhenOpened": "2026-04-22T21:45:11.265Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 11,
               "Title": "index.css",
               "DocumentMoniker": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\css\\index.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\index.css",
               "ToolTip": "D:\\Itransition\\Music Store\\Music-Store\\wwwroot\\css\\index.css",
               "RelativeToolTip": "wwwroot\\css\\index.css",
-              "ViewState": "AgIAANMAAAAAAAAAAAAWwOAAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-04-22T21:19:55.371Z",
               "EditorCaption": ""

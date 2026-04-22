@@ -1,11 +1,10 @@
-// Main app controller for Music Store
 class MusicApp {
   constructor() {
     this.currentLocale = 'en-US';
     this.currentSeed = 58933423;
     this.currentLikes = 5.0;
     this.currentPage = 1;
-    this.currentView = 'table'; // 'table' or 'gallery'
+    this.currentView = 'table';
     this.allSongs = [];
     this.debounceTimer = null;
     this.isLoading = false;
@@ -20,26 +19,22 @@ class MusicApp {
   }
 
   setupToolbar() {
-    // Language select
     document.getElementById('languageSelect').addEventListener('change', (e) => {
       this.currentLocale = e.target.value;
       this.handleParameterChange();
     });
 
-    // Seed input
     document.getElementById('seedInput').addEventListener('change', (e) => {
       this.currentSeed = BigInt(e.target.value);
       this.handleParameterChange();
     });
 
-    // Shuffle button
     document.getElementById('shuffleBtn').addEventListener('click', () => {
       this.currentSeed = BigInt(Math.floor(Math.random() * 1e13));
       document.getElementById('seedInput').value = this.currentSeed.toString();
       this.handleParameterChange();
     });
 
-    // Likes slider
     const likesSlider = document.getElementById('likesSlider');
     const likesValue = document.getElementById('likesValue');
     likesSlider.addEventListener('input', (e) => {
@@ -48,7 +43,6 @@ class MusicApp {
       this.handleLikesChange();
     });
 
-    // View toggle buttons
     document.getElementById('tableViewBtn').addEventListener('click', () => {
       this.switchView('table');
     });
@@ -56,7 +50,6 @@ class MusicApp {
       this.switchView('gallery');
     });
 
-    // Initialize displays
     document.getElementById('likesValue').textContent = this.currentLikes.toFixed(1);
   }
 
@@ -175,7 +168,6 @@ class MusicApp {
         <td class="genre-cell">${this.escapeHtml(song.genre)}</td>
       `;
 
-      // Click anywhere on row to expand
       row.addEventListener('click', (e) => {
         e.stopPropagation();
         this.toggleRowExpansion(row, song);
@@ -188,7 +180,6 @@ class MusicApp {
   }
 
   renderTablePagination(currentPage, totalPages) {
-    // Simplified pagination for now
     const paginationDiv = document.getElementById('tablePagination');
     paginationDiv.innerHTML = '';
 
@@ -213,73 +204,71 @@ class MusicApp {
   }
 
     toggleRowExpansion(row, song) {
-        // 1. Check if the current row is already expanded before we do anything
         const isAlreadyExpanded = row.classList.contains('expanded');
 
-        // 2. Close ANY currently expanded rows in the table
         document.querySelectorAll('.expandable-row.expanded').forEach((r) => {
             r.classList.remove('expanded');
-            // Update the button icon back to down arrow
             const btn = r.querySelector('.expand-btn');
             if (btn) btn.textContent = '▼';
 
-            // Remove the detail row (which is always the immediate next sibling)
             const detail = r.nextElementSibling;
             if (detail && detail.classList.contains('row-detail')) {
                 detail.remove();
             }
         });
 
-        // 3. If the row wasn't expanded, we now expand it.
-        // If it WAS expanded, we stop here (effectively toggling it off).
+    
         if (!isAlreadyExpanded) {
             row.classList.add('expanded');
-            // Update button icon to indicate collapse is possible
             const btn = row.querySelector('.expand-btn');
             if (btn) btn.textContent = '▲';
 
             const detailRow = document.createElement('tr');
             detailRow.className = 'row-detail';
             detailRow.innerHTML = `
-        <td colspan="6">
-          <div class="detail-content">
-            <div class="cover-and-controls">
-              <div class="music-info">
-                <div class="song-metadata">
-                  <h3>${this.escapeHtml(song.songTitle)}</h3>
-                  <p>${this.escapeHtml(song.artist)}</p>
-                  <p>${song.album}</p>
-                </div>
-                <div class="progress-container">
-                  <div class="progress-bar-wrapper">
-                    <span class="time-display" id="currentTime-${song.index}">0:00</span>
-                    <div class="progress-bar" id="progressBar-${song.index}">
-                      <div class="progress-fill" id="progressFill-${song.index}"></div>
+
+            <td colspan="6">
+              <div class="detail-content">
+                <div class="cover-and-controls">
+                  <canvas id="cover-${song.index}" width="300" height="300" class="album-cover"></canvas>
+                  <div class="controls">
+                    <button id="play-${song.index}" class="play-btn">▶ Play</button>
+                    <button id="stop-${song.index}" class="stop-btn" style="display:none;">⏹ Stop</button>
+                    <div class="like-count">
+                      <span class="heart">♥</span>
+                      <span class="count">${song.likeCount}</span>
                     </div>
-                    <span class="duration-display" id="duration-${song.index}">2:12</span>
                   </div>
                 </div>
-              </div>
-              <canvas id="cover-${song.index}" width="300" height="300" class="album-cover"></canvas>
-              <div class="controls">
-                <button id="play-${song.index}" class="play-btn">▶ Play</button>
-                <button id="stop-${song.index}" class="stop-btn" style="display:none;">⏹ Stop</button>
-                <div class="like-count">
-                  <span class="heart">♥</span>
-                  <span class="count">${song.likeCount}</span>
+                <div class="lyrics-section">
+      
+                  <div class="music-info">
+                    <div class="song-metadata">
+                      <h3>${this.escapeHtml(song.songTitle)}</h3>
+                       <p>By ${this.escapeHtml(song.artist)}</p>
+                       <p>From ${song.album} </p>
+                    </div>
+                    <div class="progress-container">
+                      <div class="progress-bar-wrapper">
+                        <span class="time-display" id="currentTime-${song.index}">0:00</span>
+                        <div class="progress-bar" id="progressBar-${song.index}">
+                          <div class="progress-fill" id="progressFill-${song.index}"></div>
+                        </div>
+                        <span class="duration-display" id="duration-${song.index}">2:12</span>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <h4>Lyrics</h4>
+                  <div id="lyrics-${song.index}" class="lyrics-container"></div>
                 </div>
               </div>
-            </div>
-            <div class="lyrics-section">
-              <h4>Lyrics</h4>
-              <div id="lyrics-${song.index}" class="lyrics-container"></div>
-            </div>
-          </div>
-        </td>`;
-
+            </td>`;
+                 
+      
             row.parentNode.insertBefore(detailRow, row.nextSibling);
 
-            // --- Keep all your original logic for covers, audio, and lyrics below ---
             const canvas = detailRow.querySelector(`#cover-${song.index}`);
             generateCover(canvas, BigInt(this.currentSeed) * 6364136223846793005n + BigInt(song.index), song.songTitle, song.artist);
 
@@ -365,7 +354,6 @@ class MusicApp {
   }
 
   handleLikesChange() {
-    // Only re-render like counts
     if (this.currentView === 'table') {
       this.renderTableLikeCounts();
     } else {
@@ -374,7 +362,6 @@ class MusicApp {
   }
 
   renderTableLikeCounts() {
-    // Recalculate and update like counts without re-fetching
     this.allSongs.forEach(song => {
       const likesRng = this.createSeededRng((BigInt(this.currentSeed) * 6364136223846793005n + BigInt(song.index) + 9999n) & 0x7FFFFFFFn);
       const likeCount = this.generateLikeCount(this.currentLikes, likesRng);
@@ -467,9 +454,7 @@ class MusicApp {
   }
 }
 
-// Initialize app on page load
 document.addEventListener('DOMContentLoaded', () => {
   window.musicApp = new MusicApp();
-  // Setup infinite scroll observer when gallery is ready
   setTimeout(() => window.musicApp.setupInfiniteScroll(), 100);
 });

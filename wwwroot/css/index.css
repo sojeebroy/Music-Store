@@ -38,7 +38,6 @@ body {
     padding: 0 1rem;
 }
 
-/* Navbar */
 .navbar {
     position: sticky;
     top: 0;
@@ -56,7 +55,6 @@ body {
         color: var(--accent);
     }
 
-/* Toolbar */
 .toolbar {
     position: static;
     top: 70px;
@@ -140,15 +138,13 @@ button {
 
 .view-toggle {
     display: flex;
-/*    gap: 0.5rem;
-*/    margin-left: auto;
+    margin-left: auto;
 }
 
     .view-toggle button {
         padding: 0.5rem 0.75rem;
     }
 
-/* Table View */
 #tableView {
     margin-top: 2rem;
 }
@@ -282,27 +278,25 @@ tbody tr {
     font-size: 1.2rem;
 }
 
-/* Music Player Info */
 .music-info {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 1rem;
-    margin-bottom: 1rem;
 }
 
 .song-metadata {
-    text-align: center;
+    text-align: left;
 }
 
     .song-metadata h3 {
         font-size: 1.1rem;
-        margin-bottom: 0.3rem;
     }
 
     .song-metadata p {
         font-size: 0.9rem;
         color: #666;
+        margin-bottom: 0rem;
     }
 
 @media (prefers-color-scheme: dark) {
@@ -313,7 +307,7 @@ tbody tr {
 
 .progress-container {
     width: 100%;
-    max-width: 1700px;
+    max-width: 350px;
 }
 
 .progress-bar-wrapper {
@@ -384,7 +378,6 @@ tbody tr {
         border-radius: 4px;
     }
 
-/* Pagination */
 #tablePagination {
     display: flex;
     gap: 0.5rem;
@@ -495,7 +488,6 @@ tbody tr {
     margin: 2rem 0;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .toolbar {
         flex-direction: column;

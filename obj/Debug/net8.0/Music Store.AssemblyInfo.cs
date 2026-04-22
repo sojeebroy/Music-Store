@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Music Store")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+266374051c85f4222580d192cfe639f5091dcfdb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5527c16db0867bdb13a8dfc4e17f340ce05a4568")]
 [assembly: System.Reflection.AssemblyProductAttribute("Music Store")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Music Store")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

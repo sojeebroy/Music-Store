@@ -66,7 +66,6 @@ public class SongGeneratorService
         {
             int recordIndex = (page - 1) * PageSize + i;
             
-            // Separate RNGs for content and likes
             var contentRng = new Random((int)((effectiveSeed + recordIndex) & 0x7FFFFFFF));
             var likesRng = new Random((int)((effectiveSeed + recordIndex + 9999) & 0x7FFFFFFF));
 
